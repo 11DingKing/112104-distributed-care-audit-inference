@@ -1,0 +1,5 @@
+round,care,threshold,confidence,followup_cap
+R1,clean,0.12,0.90,4
+R1,bath,0.10,0.90,3
+R2,clean,0.12,0.90,5
+R2,bath,0.10,0.90,4
