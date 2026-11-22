@@ -1,0 +1,19 @@
+round,record,scope,conclusion,org_rectification_allowed,individual_only,insufficient
+R1,东站 bath,org_estimate,"已核实 1/3，保守区间 [0.012, 0.939]，门槛 0.10，资料不足",False,False,True
+R1,东站 clean,org_estimate,"已核实 0/2，保守区间 [0.000, 0.939]，门槛 0.12，资料不足",False,False,True
+R1,西站 bath,org_estimate,"已核实 1/2，保守区间 [0.013, 0.987]，门槛 0.10，资料不足",False,False,True
+R1,西站 clean,org_estimate,"已核实 0/3，保守区间 [0.000, 0.853]，门槛 0.12，资料不足",False,False,True
+R1,N1,org,机构层面概率证据不足，整改依据应撤回；通知仍须凭回执结案,False,False,True
+R1,N2,individual,个案纠正成立，须凭回执结案；撤回机构普遍性结论不能关闭本件,False,True,False
+R1,M1,unlisted,抽签外发现：不在任一冻结清单内，不进入概率估计，只能纠正个案,False,True,False
+R1,M2,late_union,迟到的归并：无 signed 证据，不并入过去母体；当期覆盖缺口照报,False,False,True
+R1,M3,conflict,独立性更正：10 份凭证降为存疑，涉及 10 件已抽服务；其中 3 件原漏做结论撤回，须重算的层为 R1 东站 bath、R1 东站 clean、R1 西站 bath、R1 西站 clean；其中 3 层超出登记时的 东站 clean，因为该查验员的凭证跨机构、跨类型,False,True,True
+R1,东15a,directed,定向或外部发现，只能纠正个案，不进入机构概率结论,False,True,False
+R1,抽签外,external,M1 抽签外发现，只能按个案处理,False,True,False
+R2,东站 bath,org_estimate,"已核实 2/5，保守区间 [0.069, 0.853]，门槛 0.10，资料不足",False,False,True
+R2,东站 clean,org_estimate,"已核实 1/5，保守区间 [0.012, 0.790]，门槛 0.12，资料不足",False,False,True
+R2,西站 bath,org_estimate,"已核实 2/5，保守区间 [0.061, 0.871]，门槛 0.10，资料不足",False,False,True
+R2,西站 clean,org_estimate,"已核实 0/5，保守区间 [0.000, 0.655]，门槛 0.12，资料不足",False,False,True
+R2,N3,org,机构层面概率证据不足，整改依据应撤回；通知仍须凭回执结案,False,False,True
+R2,M4,conflict,独立性更正：14 份凭证降为存疑，涉及 14 件已抽服务；其中 0 件原漏做结论撤回，须重算的层为 R2 东站 bath、R2 东站 clean、R2 西站 bath、R2 西站 clean；其中 3 层超出登记时的 西站 bath，因为该查验员的凭证跨机构、跨类型,False,True,True
+R2,东15a,directed,定向或外部发现，只能纠正个案，不进入机构概率结论,False,True,False

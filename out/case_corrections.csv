@@ -1,0 +1,11 @@
+round,org,care,service,performed,lines,evidence,inspector,source,independent,individual_correction,org_estimate_contribution,note
+R1,东站,bath,东15a,2026-05-02,东15a,D1,F4,directed,True,True,False,定向或外部发现，只能纠正个案，不进入机构概率结论
+R1,东站,bath,东29a,2026-05-02,"东29a,东29b",E1东29,F3,random,True,True,True,随机抽签且未被冲突更正波及，可计入机构概率结论
+R1,西站,bath,西29a,2026-05-02,"西29a,西29b",E1西29,F3,random,True,True,True,随机抽签且未被冲突更正波及，可计入机构概率结论
+R2,东站,bath,东01a,2026-08-02,"东01a,东01b",E2东01,F2,random,True,True,True,随机抽签且未被冲突更正波及，可计入机构概率结论
+R2,东站,bath,东15a,2026-08-02,东15a,D2,F4,directed,True,True,False,定向或外部发现，只能纠正个案，不进入机构概率结论
+R2,东站,clean,东22a,2026-08-02,"东22a,东22b,东22c",E2东22,F2,random,True,True,True,随机抽签且未被冲突更正波及，可计入机构概率结论
+R2,东站,bath,东29a,2026-08-02,"东29a,东29b",E2东29,F3,random,True,True,True,随机抽签且未被冲突更正波及，可计入机构概率结论
+R2,西站,bath,西01a,2026-08-02,"西01a,西01b",E2西01,F2,random,True,True,True,随机抽签且未被冲突更正波及，可计入机构概率结论
+R2,西站,bath,西29a,2026-08-02,"西29a,西29b",E2西29,F3,random,True,True,True,随机抽签且未被冲突更正波及，可计入机构概率结论
+R1,东站,bath,,,,,,external,True,True,False,M1 抽签外发现，只能按个案处理

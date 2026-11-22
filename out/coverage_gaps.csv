@@ -1,0 +1,9 @@
+round,org,care,services,both_frames,web_only,paper_only,web_only_services,paper_only_services,same_frame_duplicate,same_frame_duplicate_services,candidate_pairs,candidate_list,services_if_candidates_merge,unlisted_findings,late_union_findings
+R1,东站,bath,19,10,5,4,"东05a,东09a,东15a,东25a,东27a","东07b,东09b,东21b,东27b",2,"东11a,东33a",2,"东09a|东09b,东27a|东27b",17,M1,
+R1,东站,clean,20,11,5,4,"东10a,东18a,东20a,东30a,东36a","东14b,东18b,东28b,东36b",1,东22a,2,"东18a|东18b,东36a|东36b",18,,
+R1,西站,bath,19,10,5,4,"西05a,西09a,西15a,西25a,西27a","西07b,西09b,西21b,西27b",2,"西11a,西33a",2,"西09a|西09b,西27a|西27b",17,,
+R1,西站,clean,20,11,5,4,"西10a,西18a,西20a,西30a,西36a","西14b,西18b,西28b,西36b",1,西22a,2,"西18a|西18b,西36a|西36b",18,,M2
+R2,东站,bath,19,10,5,4,"东05a,东09a,东15a,东25a,东27a","东07b,东09b,东21b,东27b",2,"东11a,东33a",2,"东09a|东09b,东27a|东27b",17,,
+R2,东站,clean,20,11,5,4,"东10a,东18a,东20a,东30a,东36a","东14b,东18b,东28b,东36b",1,东22a,2,"东18a|东18b,东36a|东36b",18,,
+R2,西站,bath,19,10,5,4,"西05a,西09a,西15a,西25a,西27a","西07b,西09b,西21b,西27b",2,"西11a,西33a",2,"西09a|西09b,西27a|西27b",17,,
+R2,西站,clean,20,11,5,4,"西10a,西18a,西20a,西30a,西36a","西14b,西18b,西28b,西36b",1,西22a,2,"西18a|西18b,西36a|西36b",18,,

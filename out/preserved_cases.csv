@@ -1,0 +1,4 @@
+notice,notice_scope,round,org,care,case,reason
+N2,individual,R1,东站,bath,R1:东15a（D1）,个案通知本身即独立证实，凭回执结案
+N3,org,R2,西站,bath,R2:西01a（E2西01）,机构层结论已撤回，但该个案由独立查验证实漏做，不能被撤回关闭
+N3,org,R2,西站,bath,R2:西29a（E2西29）,机构层结论已撤回，但该个案由独立查验证实漏做，不能被撤回关闭

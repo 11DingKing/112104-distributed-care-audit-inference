@@ -1,0 +1,17 @@
+round,org,care,frame,frame_lines,drawn_lines,services_in_frame,services_sampled,drawn_unverified
+R1,东站,bath,web,17,5,15,5,3
+R1,东站,bath,paper,14,4,14,4,3
+R1,东站,clean,web,17,5,16,5,4
+R1,东站,clean,paper,15,4,15,4,3
+R1,西站,bath,web,17,5,15,5,3
+R1,西站,bath,paper,14,4,14,4,4
+R1,西站,clean,web,17,5,16,5,3
+R1,西站,clean,paper,15,4,15,4,2
+R2,东站,bath,web,17,5,15,5,2
+R2,东站,bath,paper,14,4,14,4,1
+R2,东站,clean,web,17,5,16,5,2
+R2,东站,clean,paper,15,4,15,4,2
+R2,西站,bath,web,17,5,15,5,2
+R2,西站,bath,paper,14,4,14,4,2
+R2,西站,clean,web,17,5,16,5,2
+R2,西站,clean,paper,15,4,15,4,1

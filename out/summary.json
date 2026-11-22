@@ -1,0 +1,2723 @@
+{
+  "integrity": [],
+  "notes": [
+    "R1：全部 14 份未核查都来自查验员 F1（该员当轮被抽中的 14 份全部记为未核查），同轮其余查验员共抽中 20 份、无一份未核查；未核查属于该员的查验方式问题，不能当作随机缺失，补查应优先复核这批凭证",
+    "R2：全部 14 份未核查都来自查验员 F1（该员当轮被抽中的 14 份全部记为未核查），同轮其余查验员共抽中 20 份、无一份未核查；这些凭证已被 M4 独立性更正覆盖，按存疑处理，补查应优先复核这批凭证",
+    "各轮沿用同样的行号，但 126 个行号在不同轮次对应不同上门日期（如 东01a），涉及 4 个机构/类型组合；按不同服务事件分别计数，不跨轮归并"
+  ],
+  "rounds": [
+    "R1",
+    "R2"
+  ],
+  "organisations": [
+    "东站",
+    "西站"
+  ],
+  "care_types": [
+    "bath",
+    "clean"
+  ],
+  "services_by_round": {
+    "R1": 78,
+    "R2": 78
+  },
+  "estimates": [
+    {
+      "domain": "R1 东站 bath",
+      "population": "本轮冻结清单内的服务",
+      "rounds": "R1",
+      "org": "东站",
+      "care": "bath",
+      "threshold": 0.1,
+      "confidence": 0.9,
+      "followup_cap": 3,
+      "services": 19,
+      "drawn": 9,
+      "absent": 1,
+      "valid": 2,
+      "unresolved": 6,
+      "verified": 3,
+      "lower": 0.011638466884251797,
+      "upper": 0.9392309503492315,
+      "complete_lower": 0.034510615394370225,
+      "complete_upper": 0.8041998943409083,
+      "ht_lower": 0.10615521855486175,
+      "ht_upper": 0.7955417045529515,
+      "design_effect": 1.093780692372742,
+      "effective_n": 8,
+      "deff_lower": 0.013083718633998431,
+      "deff_upper": 0.9869162813660015,
+      "decision": "资料不足",
+      "decision_design_adjusted": "资料不足",
+      "decision_if_unverified_ignored": "资料不足",
+      "absent_units": [
+        [
+          "R1:东29a",
+          "absent",
+          0.495798319327731
+        ]
+      ],
+      "unresolved_units": [
+        [
+          "R1:东01a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:东03a",
+          "unverified",
+          0.495798319327731
+        ],
+        [
+          "R1:东13a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:东19a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:东27b",
+          "unverified",
+          0.2857142857142857
+        ],
+        [
+          "R1:东33a",
+          "unverified",
+          0.6533613445378151
+        ]
+      ]
+    },
+    {
+      "domain": "R1 东站 clean",
+      "population": "本轮冻结清单内的服务",
+      "rounds": "R1",
+      "org": "东站",
+      "care": "clean",
+      "threshold": 0.12,
+      "confidence": 0.9,
+      "followup_cap": 4,
+      "services": 20,
+      "drawn": 9,
+      "absent": 0,
+      "valid": 2,
+      "unresolved": 7,
+      "verified": 2,
+      "lower": 0.0,
+      "upper": 0.9392309503492315,
+      "complete_lower": 0.0,
+      "complete_upper": 0.6837722339831621,
+      "ht_lower": 0.0,
+      "ht_upper": 1.0,
+      "design_effect": 1.08808076202108,
+      "effective_n": 8,
+      "deff_lower": 0.0,
+      "deff_upper": 0.9869162813660015,
+      "decision": "资料不足",
+      "decision_design_adjusted": "资料不足",
+      "decision_if_unverified_ignored": "资料不足",
+      "absent_units": [],
+      "unresolved_units": [
+        [
+          "R1:东04a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R1:东12a",
+          "unverified",
+          0.48235294117647054
+        ],
+        [
+          "R1:东18b",
+          "unverified",
+          0.2666666666666667
+        ],
+        [
+          "R1:东22a",
+          "contested",
+          0.6441176470588236
+        ],
+        [
+          "R1:东28b",
+          "contested",
+          0.2666666666666667
+        ],
+        [
+          "R1:东30a",
+          "unverified",
+          0.2941176470588235
+        ],
+        [
+          "R1:东36b",
+          "unverified",
+          0.2666666666666667
+        ]
+      ]
+    },
+    {
+      "domain": "R1 西站 bath",
+      "population": "本轮冻结清单内的服务",
+      "rounds": "R1",
+      "org": "西站",
+      "care": "bath",
+      "threshold": 0.1,
+      "confidence": 0.9,
+      "followup_cap": 3,
+      "services": 19,
+      "drawn": 8,
+      "absent": 1,
+      "valid": 1,
+      "unresolved": 6,
+      "verified": 2,
+      "lower": 0.013083718633998431,
+      "upper": 0.9869162813660015,
+      "complete_lower": 0.051316701949486176,
+      "complete_upper": 0.9486832980505138,
+      "ht_lower": 0.10615521855486175,
+      "ht_upper": 0.8735970123138791,
+      "design_effect": 1.1065038682834651,
+      "effective_n": 7,
+      "deff_lower": 0.014938794558884527,
+      "deff_upper": 1.0,
+      "decision": "资料不足",
+      "decision_design_adjusted": "资料不足",
+      "decision_if_unverified_ignored": "资料不足",
+      "absent_units": [
+        [
+          "R1:西29a",
+          "absent",
+          0.495798319327731
+        ]
+      ],
+      "unresolved_units": [
+        [
+          "R1:西01a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:西03a",
+          "unverified",
+          0.495798319327731
+        ],
+        [
+          "R1:西09b",
+          "unverified",
+          0.2857142857142857
+        ],
+        [
+          "R1:西19a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:西27b",
+          "unverified",
+          0.2857142857142857
+        ],
+        [
+          "R1:西33a",
+          "unverified",
+          0.6533613445378151
+        ]
+      ]
+    },
+    {
+      "domain": "R1 西站 clean",
+      "population": "本轮冻结清单内的服务",
+      "rounds": "R1",
+      "org": "西站",
+      "care": "clean",
+      "threshold": 0.12,
+      "confidence": 0.9,
+      "followup_cap": 4,
+      "services": 20,
+      "drawn": 8,
+      "absent": 0,
+      "valid": 3,
+      "unresolved": 5,
+      "verified": 3,
+      "lower": 0.0,
+      "upper": 0.853145067648656,
+      "complete_lower": 0.0,
+      "complete_upper": 0.5358411166387221,
+      "ht_lower": 0.0,
+      "ht_upper": 0.6684756097560975,
+      "design_effect": 1.0729383204027976,
+      "effective_n": 7,
+      "deff_lower": 0.0,
+      "deff_upper": 0.9211765538398586,
+      "decision": "资料不足",
+      "decision_design_adjusted": "资料不足",
+      "decision_if_unverified_ignored": "资料不足",
+      "absent_units": [],
+      "unresolved_units": [
+        [
+          "R1:西04a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R1:西12a",
+          "unverified",
+          0.48235294117647054
+        ],
+        [
+          "R1:西18b",
+          "unverified",
+          0.2666666666666667
+        ],
+        [
+          "R1:西34a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R1:西36a",
+          "unverified",
+          0.2941176470588235
+        ]
+      ]
+    },
+    {
+      "domain": "R1 区域 bath",
+      "population": "本轮冻结清单内的服务",
+      "rounds": "R1",
+      "org": "区域",
+      "care": "bath",
+      "threshold": 0.1,
+      "confidence": 0.9,
+      "followup_cap": 3,
+      "services": 38,
+      "drawn": 17,
+      "absent": 2,
+      "valid": 3,
+      "unresolved": 12,
+      "verified": 5,
+      "lower": 0.031734005497605355,
+      "upper": 0.9333324461583179,
+      "complete_lower": 0.11223495854585858,
+      "complete_upper": 0.7533635467115334,
+      "ht_lower": 0.10615521855486175,
+      "ht_upper": 0.8345693584334154,
+      "design_effect": 1.0999594317424286,
+      "effective_n": 15,
+      "deff_lower": 0.03603699250085318,
+      "deff_upper": 0.993000576496025,
+      "decision": "资料不足",
+      "decision_design_adjusted": "资料不足",
+      "decision_if_unverified_ignored": "超限",
+      "absent_units": [
+        [
+          "R1:东29a",
+          "absent",
+          0.495798319327731
+        ],
+        [
+          "R1:西29a",
+          "absent",
+          0.495798319327731
+        ]
+      ],
+      "unresolved_units": [
+        [
+          "R1:东01a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:东03a",
+          "unverified",
+          0.495798319327731
+        ],
+        [
+          "R1:东13a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:东19a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:东27b",
+          "unverified",
+          0.2857142857142857
+        ],
+        [
+          "R1:东33a",
+          "unverified",
+          0.6533613445378151
+        ],
+        [
+          "R1:西01a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:西03a",
+          "unverified",
+          0.495798319327731
+        ],
+        [
+          "R1:西09b",
+          "unverified",
+          0.2857142857142857
+        ],
+        [
+          "R1:西19a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:西27b",
+          "unverified",
+          0.2857142857142857
+        ],
+        [
+          "R1:西33a",
+          "unverified",
+          0.6533613445378151
+        ]
+      ]
+    },
+    {
+      "domain": "R1 区域 clean",
+      "population": "本轮冻结清单内的服务",
+      "rounds": "R1",
+      "org": "区域",
+      "care": "clean",
+      "threshold": 0.12,
+      "confidence": 0.9,
+      "followup_cap": 4,
+      "services": 40,
+      "drawn": 17,
+      "absent": 0,
+      "valid": 5,
+      "unresolved": 12,
+      "verified": 5,
+      "lower": 0.0,
+      "upper": 0.8494230880752582,
+      "complete_lower": 0.0,
+      "complete_upper": 0.36904265551980675,
+      "ht_lower": 0.0,
+      "ht_upper": 0.8429591268515425,
+      "design_effect": 1.083961890655629,
+      "effective_n": 15,
+      "deff_lower": 0.0,
+      "deff_upper": 0.9241412218425649,
+      "decision": "资料不足",
+      "decision_design_adjusted": "资料不足",
+      "decision_if_unverified_ignored": "资料不足",
+      "absent_units": [],
+      "unresolved_units": [
+        [
+          "R1:东04a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R1:东12a",
+          "unverified",
+          0.48235294117647054
+        ],
+        [
+          "R1:东18b",
+          "unverified",
+          0.2666666666666667
+        ],
+        [
+          "R1:东22a",
+          "contested",
+          0.6441176470588236
+        ],
+        [
+          "R1:东28b",
+          "contested",
+          0.2666666666666667
+        ],
+        [
+          "R1:东30a",
+          "unverified",
+          0.2941176470588235
+        ],
+        [
+          "R1:东36b",
+          "unverified",
+          0.2666666666666667
+        ],
+        [
+          "R1:西04a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R1:西12a",
+          "unverified",
+          0.48235294117647054
+        ],
+        [
+          "R1:西18b",
+          "unverified",
+          0.2666666666666667
+        ],
+        [
+          "R1:西34a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R1:西36a",
+          "unverified",
+          0.2941176470588235
+        ]
+      ]
+    },
+    {
+      "domain": "R2 东站 bath",
+      "population": "本轮冻结清单内的服务",
+      "rounds": "R2",
+      "org": "东站",
+      "care": "bath",
+      "threshold": 0.1,
+      "confidence": 0.9,
+      "followup_cap": 4,
+      "services": 19,
+      "drawn": 8,
+      "absent": 2,
+      "valid": 3,
+      "unresolved": 3,
+      "verified": 5,
+      "lower": 0.06862604725282423,
+      "upper": 0.853145067648656,
+      "complete_lower": 0.11223495854585858,
+      "complete_upper": 0.7533635467115334,
+      "ht_lower": 0.2123104371097235,
+      "ht_upper": 0.5832312674432281,
+      "design_effect": 1.0762244294481893,
+      "effective_n": 7,
+      "deff_lower": 0.07882344616014131,
+      "deff_upper": 0.9211765538398586,
+      "decision": "资料不足",
+      "decision_design_adjusted": "资料不足",
+      "decision_if_unverified_ignored": "超限",
+      "absent_units": [
+        [
+          "R2:东01a",
+          "absent",
+          0.495798319327731
+        ],
+        [
+          "R2:东29a",
+          "absent",
+          0.495798319327731
+        ]
+      ],
+      "unresolved_units": [
+        [
+          "R2:东03a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R2:东27b",
+          "contested",
+          0.2857142857142857
+        ],
+        [
+          "R2:东33a",
+          "contested",
+          0.6533613445378151
+        ]
+      ]
+    },
+    {
+      "domain": "R2 东站 clean",
+      "population": "本轮冻结清单内的服务",
+      "rounds": "R2",
+      "org": "东站",
+      "care": "clean",
+      "threshold": 0.12,
+      "confidence": 0.9,
+      "followup_cap": 5,
+      "services": 20,
+      "drawn": 9,
+      "absent": 1,
+      "valid": 4,
+      "unresolved": 4,
+      "verified": 5,
+      "lower": 0.011638466884251797,
+      "upper": 0.7896037618446188,
+      "complete_lower": 0.020851637639023257,
+      "complete_upper": 0.583890374619529,
+      "ht_lower": 0.0776255707762557,
+      "ht_upper": 0.7262841073616215,
+      "design_effect": 1.08808076202108,
+      "effective_n": 8,
+      "deff_lower": 0.013083718633998431,
+      "deff_upper": 0.853145067648656,
+      "decision": "资料不足",
+      "decision_design_adjusted": "资料不足",
+      "decision_if_unverified_ignored": "资料不足",
+      "absent_units": [
+        [
+          "R2:东22a",
+          "absent",
+          0.6441176470588236
+        ]
+      ],
+      "unresolved_units": [
+        [
+          "R2:东12a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R2:东18b",
+          "contested",
+          0.2666666666666667
+        ],
+        [
+          "R2:东30a",
+          "contested",
+          0.2941176470588235
+        ],
+        [
+          "R2:东36b",
+          "contested",
+          0.2666666666666667
+        ]
+      ]
+    },
+    {
+      "domain": "R2 西站 bath",
+      "population": "本轮冻结清单内的服务",
+      "rounds": "R2",
+      "org": "西站",
+      "care": "bath",
+      "threshold": 0.1,
+      "confidence": 0.9,
+      "followup_cap": 4,
+      "services": 19,
+      "drawn": 9,
+      "absent": 2,
+      "valid": 3,
+      "unresolved": 4,
+      "verified": 5,
+      "lower": 0.0607690496507684,
+      "upper": 0.8705027031423105,
+      "complete_lower": 0.11223495854585858,
+      "complete_upper": 0.7533635467115334,
+      "ht_lower": 0.2123104371097235,
+      "ht_upper": 0.7674417937590176,
+      "design_effect": 1.0982500536496618,
+      "effective_n": 8,
+      "deff_lower": 0.06862604725282423,
+      "deff_upper": 0.9313739527471758,
+      "decision": "资料不足",
+      "decision_design_adjusted": "资料不足",
+      "decision_if_unverified_ignored": "超限",
+      "absent_units": [
+        [
+          "R2:西01a",
+          "absent",
+          0.495798319327731
+        ],
+        [
+          "R2:西29a",
+          "absent",
+          0.495798319327731
+        ]
+      ],
+      "unresolved_units": [
+        [
+          "R2:西03a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R2:西09b",
+          "contested",
+          0.2857142857142857
+        ],
+        [
+          "R2:西27b",
+          "contested",
+          0.2857142857142857
+        ],
+        [
+          "R2:西33a",
+          "contested",
+          0.6533613445378151
+        ]
+      ]
+    },
+    {
+      "domain": "R2 西站 clean",
+      "population": "本轮冻结清单内的服务",
+      "rounds": "R2",
+      "org": "西站",
+      "care": "clean",
+      "threshold": 0.12,
+      "confidence": 0.9,
+      "followup_cap": 5,
+      "services": 20,
+      "drawn": 8,
+      "absent": 0,
+      "valid": 5,
+      "unresolved": 3,
+      "verified": 5,
+      "lower": 0.0,
+      "upper": 0.6553768131459812,
+      "complete_lower": 0.0,
+      "complete_upper": 0.36904265551980675,
+      "ht_lower": 0.0,
+      "ht_upper": 0.4611585365853658,
+      "design_effect": 1.0729383204027976,
+      "effective_n": 7,
+      "deff_lower": 0.0,
+      "deff_upper": 0.7213979514182869,
+      "decision": "资料不足",
+      "decision_design_adjusted": "资料不足",
+      "decision_if_unverified_ignored": "资料不足",
+      "absent_units": [],
+      "unresolved_units": [
+        [
+          "R2:西12a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R2:西18b",
+          "contested",
+          0.2666666666666667
+        ],
+        [
+          "R2:西36a",
+          "contested",
+          0.2941176470588235
+        ]
+      ]
+    },
+    {
+      "domain": "R2 区域 bath",
+      "population": "本轮冻结清单内的服务",
+      "rounds": "R2",
+      "org": "区域",
+      "care": "bath",
+      "threshold": 0.1,
+      "confidence": 0.9,
+      "followup_cap": 4,
+      "services": 38,
+      "drawn": 17,
+      "absent": 4,
+      "valid": 6,
+      "unresolved": 7,
+      "verified": 10,
+      "lower": 0.10681666417321695,
+      "upper": 0.8028385411394332,
+      "complete_lower": 0.1875622966473382,
+      "complete_upper": 0.6457840711273908,
+      "ht_lower": 0.2123104371097235,
+      "ht_upper": 0.6753365306011228,
+      "design_effect": 1.0901220195701227,
+      "effective_n": 15,
+      "deff_lower": 0.12176872039048331,
+      "deff_upper": 0.8782312796095166,
+      "decision": "超限",
+      "decision_design_adjusted": "超限",
+      "decision_if_unverified_ignored": "超限",
+      "absent_units": [
+        [
+          "R2:东01a",
+          "absent",
+          0.495798319327731
+        ],
+        [
+          "R2:东29a",
+          "absent",
+          0.495798319327731
+        ],
+        [
+          "R2:西01a",
+          "absent",
+          0.495798319327731
+        ],
+        [
+          "R2:西29a",
+          "absent",
+          0.495798319327731
+        ]
+      ],
+      "unresolved_units": [
+        [
+          "R2:东03a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R2:东27b",
+          "contested",
+          0.2857142857142857
+        ],
+        [
+          "R2:东33a",
+          "contested",
+          0.6533613445378151
+        ],
+        [
+          "R2:西03a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R2:西09b",
+          "contested",
+          0.2857142857142857
+        ],
+        [
+          "R2:西27b",
+          "contested",
+          0.2857142857142857
+        ],
+        [
+          "R2:西33a",
+          "contested",
+          0.6533613445378151
+        ]
+      ]
+    },
+    {
+      "domain": "R2 区域 clean",
+      "population": "本轮冻结清单内的服务",
+      "rounds": "R2",
+      "org": "区域",
+      "care": "clean",
+      "threshold": 0.12,
+      "confidence": 0.9,
+      "followup_cap": 5,
+      "services": 40,
+      "drawn": 17,
+      "absent": 1,
+      "valid": 9,
+      "unresolved": 7,
+      "verified": 10,
+      "lower": 0.006178511404421216,
+      "upper": 0.6496051720204725,
+      "complete_lower": 0.010480741793785608,
+      "complete_upper": 0.33684772330672474,
+      "ht_lower": 0.03881278538812785,
+      "ht_upper": 0.5937213219734937,
+      "design_effect": 1.083961890655629,
+      "effective_n": 15,
+      "deff_lower": 0.006999423503975033,
+      "deff_upper": 0.7178158041185065,
+      "decision": "资料不足",
+      "decision_design_adjusted": "资料不足",
+      "decision_if_unverified_ignored": "资料不足",
+      "absent_units": [
+        [
+          "R2:东22a",
+          "absent",
+          0.6441176470588236
+        ]
+      ],
+      "unresolved_units": [
+        [
+          "R2:东12a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R2:东18b",
+          "contested",
+          0.2666666666666667
+        ],
+        [
+          "R2:东30a",
+          "contested",
+          0.2941176470588235
+        ],
+        [
+          "R2:东36b",
+          "contested",
+          0.2666666666666667
+        ],
+        [
+          "R2:西12a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R2:西18b",
+          "contested",
+          0.2666666666666667
+        ],
+        [
+          "R2:西36a",
+          "contested",
+          0.2941176470588235
+        ]
+      ]
+    }
+  ],
+  "cumulative_estimates": [
+    {
+      "domain": "累计 东站 bath",
+      "population": "各轮独立服务事件之和（同名行号不视为同一件）",
+      "rounds": "R1+R2",
+      "org": "东站",
+      "care": "bath",
+      "threshold": null,
+      "confidence": null,
+      "followup_cap": null,
+      "services": 38,
+      "drawn": 17,
+      "absent": 3,
+      "valid": 5,
+      "unresolved": 9,
+      "verified": 8,
+      "lower": 0.06666755384168216,
+      "upper": 0.8494230880752582,
+      "complete_lower": 0.14685493235134378,
+      "complete_upper": 0.6553768131459812,
+      "ht_lower": 0.15923282783229262,
+      "ht_upper": 0.6893864859980896,
+      "design_effect": 1.0873592810153048,
+      "effective_n": 15,
+      "deff_lower": 0.07585877815743508,
+      "deff_upper": 0.9241412218425649,
+      "decision": "参考",
+      "decision_design_adjusted": "参考",
+      "decision_if_unverified_ignored": null,
+      "absent_units": [
+        [
+          "R1:东29a",
+          "absent",
+          0.495798319327731
+        ],
+        [
+          "R2:东01a",
+          "absent",
+          0.495798319327731
+        ],
+        [
+          "R2:东29a",
+          "absent",
+          0.495798319327731
+        ]
+      ],
+      "unresolved_units": [
+        [
+          "R1:东01a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:东03a",
+          "unverified",
+          0.495798319327731
+        ],
+        [
+          "R1:东13a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:东19a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:东27b",
+          "unverified",
+          0.2857142857142857
+        ],
+        [
+          "R1:东33a",
+          "unverified",
+          0.6533613445378151
+        ],
+        [
+          "R2:东03a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R2:东27b",
+          "contested",
+          0.2857142857142857
+        ],
+        [
+          "R2:东33a",
+          "contested",
+          0.6533613445378151
+        ]
+      ]
+    },
+    {
+      "domain": "累计 东站 clean",
+      "population": "各轮独立服务事件之和（同名行号不视为同一件）",
+      "rounds": "R1+R2",
+      "org": "东站",
+      "care": "clean",
+      "threshold": null,
+      "confidence": null,
+      "followup_cap": null,
+      "services": 40,
+      "drawn": 18,
+      "absent": 1,
+      "valid": 6,
+      "unresolved": 11,
+      "verified": 7,
+      "lower": 0.005836264433394189,
+      "upper": 0.8145097153152419,
+      "complete_lower": 0.014938794558884527,
+      "complete_upper": 0.45256494335779973,
+      "ht_lower": 0.03881278538812785,
+      "ht_upper": 0.8718633756543046,
+      "design_effect": 1.08808076202108,
+      "effective_n": 16,
+      "deff_lower": 0.006563398416385369,
+      "deff_upper": 0.8861977959928962,
+      "decision": "参考",
+      "decision_design_adjusted": "参考",
+      "decision_if_unverified_ignored": null,
+      "absent_units": [
+        [
+          "R2:东22a",
+          "absent",
+          0.6441176470588236
+        ]
+      ],
+      "unresolved_units": [
+        [
+          "R1:东04a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R1:东12a",
+          "unverified",
+          0.48235294117647054
+        ],
+        [
+          "R1:东18b",
+          "unverified",
+          0.2666666666666667
+        ],
+        [
+          "R1:东22a",
+          "contested",
+          0.6441176470588236
+        ],
+        [
+          "R1:东28b",
+          "contested",
+          0.2666666666666667
+        ],
+        [
+          "R1:东30a",
+          "unverified",
+          0.2941176470588235
+        ],
+        [
+          "R1:东36b",
+          "unverified",
+          0.2666666666666667
+        ],
+        [
+          "R2:东12a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R2:东18b",
+          "contested",
+          0.2666666666666667
+        ],
+        [
+          "R2:东30a",
+          "contested",
+          0.2941176470588235
+        ],
+        [
+          "R2:东36b",
+          "contested",
+          0.2666666666666667
+        ]
+      ]
+    },
+    {
+      "domain": "累计 西站 bath",
+      "population": "各轮独立服务事件之和（同名行号不视为同一件）",
+      "rounds": "R1+R2",
+      "org": "西站",
+      "care": "bath",
+      "threshold": null,
+      "confidence": null,
+      "followup_cap": null,
+      "services": 38,
+      "drawn": 17,
+      "absent": 3,
+      "valid": 4,
+      "unresolved": 10,
+      "verified": 7,
+      "lower": 0.06666755384168216,
+      "upper": 0.8931833358267831,
+      "complete_lower": 0.16963841739720048,
+      "complete_upper": 0.7213979514182869,
+      "ht_lower": 0.15923282783229262,
+      "ht_upper": 0.8205194030364482,
+      "design_effect": 1.102226306892876,
+      "effective_n": 15,
+      "deff_lower": 0.07585877815743508,
+      "deff_upper": 0.9639630074991468,
+      "decision": "参考",
+      "decision_design_adjusted": "参考",
+      "decision_if_unverified_ignored": null,
+      "absent_units": [
+        [
+          "R1:西29a",
+          "absent",
+          0.495798319327731
+        ],
+        [
+          "R2:西01a",
+          "absent",
+          0.495798319327731
+        ],
+        [
+          "R2:西29a",
+          "absent",
+          0.495798319327731
+        ]
+      ],
+      "unresolved_units": [
+        [
+          "R1:西01a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:西03a",
+          "unverified",
+          0.495798319327731
+        ],
+        [
+          "R1:西09b",
+          "unverified",
+          0.2857142857142857
+        ],
+        [
+          "R1:西19a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:西27b",
+          "unverified",
+          0.2857142857142857
+        ],
+        [
+          "R1:西33a",
+          "unverified",
+          0.6533613445378151
+        ],
+        [
+          "R2:西03a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R2:西09b",
+          "contested",
+          0.2857142857142857
+        ],
+        [
+          "R2:西27b",
+          "contested",
+          0.2857142857142857
+        ],
+        [
+          "R2:西33a",
+          "contested",
+          0.6533613445378151
+        ]
+      ]
+    },
+    {
+      "domain": "累计 西站 clean",
+      "population": "各轮独立服务事件之和（同名行号不视为同一件）",
+      "rounds": "R1+R2",
+      "org": "西站",
+      "care": "clean",
+      "threshold": null,
+      "confidence": null,
+      "followup_cap": null,
+      "services": 40,
+      "drawn": 16,
+      "absent": 0,
+      "valid": 8,
+      "unresolved": 8,
+      "verified": 8,
+      "lower": 0.0,
+      "upper": 0.682172670891527,
+      "complete_lower": 0.0,
+      "complete_upper": 0.2501057906675441,
+      "ht_lower": 0.0,
+      "ht_upper": 0.5648170731707317,
+      "design_effect": 1.0729383204027976,
+      "effective_n": 14,
+      "deff_lower": 0.0,
+      "deff_upper": 0.7568430305802718,
+      "decision": "参考",
+      "decision_design_adjusted": "参考",
+      "decision_if_unverified_ignored": null,
+      "absent_units": [],
+      "unresolved_units": [
+        [
+          "R1:西04a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R1:西12a",
+          "unverified",
+          0.48235294117647054
+        ],
+        [
+          "R1:西18b",
+          "unverified",
+          0.2666666666666667
+        ],
+        [
+          "R1:西34a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R1:西36a",
+          "unverified",
+          0.2941176470588235
+        ],
+        [
+          "R2:西12a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R2:西18b",
+          "contested",
+          0.2666666666666667
+        ],
+        [
+          "R2:西36a",
+          "contested",
+          0.2941176470588235
+        ]
+      ]
+    },
+    {
+      "domain": "累计 区域 bath",
+      "population": "各轮独立服务事件之和（同名行号不视为同一件）",
+      "rounds": "R1+R2",
+      "org": "区域",
+      "care": "bath",
+      "threshold": null,
+      "confidence": null,
+      "followup_cap": null,
+      "services": 76,
+      "drawn": 34,
+      "absent": 6,
+      "valid": 9,
+      "unresolved": 19,
+      "verified": 15,
+      "lower": 0.09541083575020476,
+      "upper": 0.8334941185229809,
+      "complete_lower": 0.2255912736836398,
+      "complete_upper": 0.5964668314291472,
+      "ht_lower": 0.15923282783229264,
+      "ht_upper": 0.7549529445172691,
+      "design_effect": 1.0955949273238252,
+      "effective_n": 31,
+      "deff_lower": 0.1049559223248569,
+      "deff_upper": 0.8950440776751432,
+      "decision": "参考",
+      "decision_design_adjusted": "参考",
+      "decision_if_unverified_ignored": null,
+      "absent_units": [
+        [
+          "R1:东29a",
+          "absent",
+          0.495798319327731
+        ],
+        [
+          "R1:西29a",
+          "absent",
+          0.495798319327731
+        ],
+        [
+          "R2:东01a",
+          "absent",
+          0.495798319327731
+        ],
+        [
+          "R2:东29a",
+          "absent",
+          0.495798319327731
+        ],
+        [
+          "R2:西01a",
+          "absent",
+          0.495798319327731
+        ],
+        [
+          "R2:西29a",
+          "absent",
+          0.495798319327731
+        ]
+      ],
+      "unresolved_units": [
+        [
+          "R1:东01a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:东03a",
+          "unverified",
+          0.495798319327731
+        ],
+        [
+          "R1:东13a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:东19a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:东27b",
+          "unverified",
+          0.2857142857142857
+        ],
+        [
+          "R1:东33a",
+          "unverified",
+          0.6533613445378151
+        ],
+        [
+          "R1:西01a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:西03a",
+          "unverified",
+          0.495798319327731
+        ],
+        [
+          "R1:西09b",
+          "unverified",
+          0.2857142857142857
+        ],
+        [
+          "R1:西19a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R1:西27b",
+          "unverified",
+          0.2857142857142857
+        ],
+        [
+          "R1:西33a",
+          "unverified",
+          0.6533613445378151
+        ],
+        [
+          "R2:东03a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R2:东27b",
+          "contested",
+          0.2857142857142857
+        ],
+        [
+          "R2:东33a",
+          "contested",
+          0.6533613445378151
+        ],
+        [
+          "R2:西03a",
+          "contested",
+          0.495798319327731
+        ],
+        [
+          "R2:西09b",
+          "contested",
+          0.2857142857142857
+        ],
+        [
+          "R2:西27b",
+          "contested",
+          0.2857142857142857
+        ],
+        [
+          "R2:西33a",
+          "contested",
+          0.6533613445378151
+        ]
+      ]
+    },
+    {
+      "domain": "累计 区域 clean",
+      "population": "各轮独立服务事件之和（同名行号不视为同一件）",
+      "rounds": "R1+R2",
+      "org": "区域",
+      "care": "clean",
+      "threshold": null,
+      "confidence": null,
+      "followup_cap": null,
+      "services": 80,
+      "drawn": 34,
+      "absent": 1,
+      "valid": 14,
+      "unresolved": 19,
+      "verified": 15,
+      "lower": 0.0030940422509358467,
+      "upper": 0.704270991515402,
+      "complete_lower": 0.006999423503975033,
+      "complete_upper": 0.2355688540178032,
+      "ht_lower": 0.019406392694063926,
+      "ht_upper": 0.7183402244125181,
+      "design_effect": 1.083961890655628,
+      "effective_n": 31,
+      "deff_lower": 0.0033929571790239366,
+      "deff_upper": 0.7608900250485531,
+      "decision": "参考",
+      "decision_design_adjusted": "参考",
+      "decision_if_unverified_ignored": null,
+      "absent_units": [
+        [
+          "R2:东22a",
+          "absent",
+          0.6441176470588236
+        ]
+      ],
+      "unresolved_units": [
+        [
+          "R1:东04a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R1:东12a",
+          "unverified",
+          0.48235294117647054
+        ],
+        [
+          "R1:东18b",
+          "unverified",
+          0.2666666666666667
+        ],
+        [
+          "R1:东22a",
+          "contested",
+          0.6441176470588236
+        ],
+        [
+          "R1:东28b",
+          "contested",
+          0.2666666666666667
+        ],
+        [
+          "R1:东30a",
+          "unverified",
+          0.2941176470588235
+        ],
+        [
+          "R1:东36b",
+          "unverified",
+          0.2666666666666667
+        ],
+        [
+          "R1:西04a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R1:西12a",
+          "unverified",
+          0.48235294117647054
+        ],
+        [
+          "R1:西18b",
+          "unverified",
+          0.2666666666666667
+        ],
+        [
+          "R1:西34a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R1:西36a",
+          "unverified",
+          0.2941176470588235
+        ],
+        [
+          "R2:东12a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R2:东18b",
+          "contested",
+          0.2666666666666667
+        ],
+        [
+          "R2:东30a",
+          "contested",
+          0.2941176470588235
+        ],
+        [
+          "R2:东36b",
+          "contested",
+          0.2666666666666667
+        ],
+        [
+          "R2:西12a",
+          "contested",
+          0.48235294117647054
+        ],
+        [
+          "R2:西18b",
+          "contested",
+          0.2666666666666667
+        ],
+        [
+          "R2:西36a",
+          "contested",
+          0.2941176470588235
+        ]
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "finding": "M1",
+      "round": "R1",
+      "org": "东站",
+      "care": "bath",
+      "kind": "unlisted",
+      "inspector": "",
+      "related_evidence": "",
+      "recorded": "2026-05-22",
+      "effect_class": "individual_only",
+      "affected_evidence": "",
+      "affected_units": "",
+      "affected_strata": "",
+      "strata_beyond_record": "",
+      "withdrawn_absent": "",
+      "effect": "抽签外发现：不在任一冻结清单内，不进入概率估计，只能纠正个案"
+    },
+    {
+      "finding": "M2",
+      "round": "R1",
+      "org": "西站",
+      "care": "clean",
+      "kind": "late_union",
+      "inspector": "",
+      "related_evidence": "",
+      "recorded": "2026-05-20",
+      "effect_class": "coverage_gap",
+      "affected_evidence": "",
+      "affected_units": "",
+      "affected_strata": "",
+      "strata_beyond_record": "",
+      "withdrawn_absent": "",
+      "effect": "迟到的归并：无 signed 证据，不并入过去母体；当期覆盖缺口照报"
+    },
+    {
+      "finding": "M3",
+      "round": "R1",
+      "org": "东站",
+      "care": "clean",
+      "kind": "conflict",
+      "inspector": "F2",
+      "related_evidence": "",
+      "recorded": "2026-05-26",
+      "effect_class": "org_conclusion_withdrawn",
+      "affected_evidence": "E1东01,E1东04,E1东13,E1东19,E1东22,E1东28,E1西01,E1西04,E1西19,E1西34",
+      "affected_units": "东01a,东04a,东13a,东19a,东22a,东28b,西01a,西04a,西19a,西34a",
+      "affected_strata": "R1 东站 bath;R1 东站 clean;R1 西站 bath;R1 西站 clean",
+      "strata_beyond_record": "R1 东站 bath;R1 西站 bath;R1 西站 clean",
+      "withdrawn_absent": "东01a,东22a,西01a",
+      "effect": "独立性更正：10 份凭证降为存疑，涉及 10 件已抽服务；其中 3 件原漏做结论撤回，须重算的层为 R1 东站 bath、R1 东站 clean、R1 西站 bath、R1 西站 clean；其中 3 层超出登记时的 东站 clean，因为该查验员的凭证跨机构、跨类型"
+    },
+    {
+      "finding": "M4",
+      "round": "R2",
+      "org": "西站",
+      "care": "bath",
+      "kind": "conflict",
+      "inspector": "F1",
+      "related_evidence": "",
+      "recorded": "2026-08-23",
+      "effect_class": "org_conclusion_withdrawn",
+      "affected_evidence": "E2东03,E2东12,E2东18,E2东27,E2东30,E2东33,E2东36,E2西03,E2西09,E2西12,E2西18,E2西27,E2西33,E2西36",
+      "affected_units": "东03a,东12a,东18b,东27b,东30a,东33a,东36b,西03a,西09b,西12a,西18b,西27b,西33a,西36a",
+      "affected_strata": "R2 东站 bath;R2 东站 clean;R2 西站 bath;R2 西站 clean",
+      "strata_beyond_record": "R2 东站 bath;R2 东站 clean;R2 西站 clean",
+      "withdrawn_absent": "",
+      "effect": "独立性更正：14 份凭证降为存疑，涉及 14 件已抽服务；其中 0 件原漏做结论撤回，须重算的层为 R2 东站 bath、R2 东站 clean、R2 西站 bath、R2 西站 clean；其中 3 层超出登记时的 西站 bath，因为该查验员的凭证跨机构、跨类型"
+    }
+  ],
+  "case_corrections": [
+    {
+      "round": "R1",
+      "org": "东站",
+      "care": "bath",
+      "service": "东15a",
+      "performed": "2026-05-02",
+      "lines": "东15a",
+      "evidence": "D1",
+      "inspector": "F4",
+      "source": "directed",
+      "independent": true,
+      "individual_correction": true,
+      "org_estimate_contribution": false,
+      "note": "定向或外部发现，只能纠正个案，不进入机构概率结论"
+    },
+    {
+      "round": "R1",
+      "org": "东站",
+      "care": "bath",
+      "service": "东29a",
+      "performed": "2026-05-02",
+      "lines": "东29a,东29b",
+      "evidence": "E1东29",
+      "inspector": "F3",
+      "source": "random",
+      "independent": true,
+      "individual_correction": true,
+      "org_estimate_contribution": true,
+      "note": "随机抽签且未被冲突更正波及，可计入机构概率结论"
+    },
+    {
+      "round": "R1",
+      "org": "西站",
+      "care": "bath",
+      "service": "西29a",
+      "performed": "2026-05-02",
+      "lines": "西29a,西29b",
+      "evidence": "E1西29",
+      "inspector": "F3",
+      "source": "random",
+      "independent": true,
+      "individual_correction": true,
+      "org_estimate_contribution": true,
+      "note": "随机抽签且未被冲突更正波及，可计入机构概率结论"
+    },
+    {
+      "round": "R2",
+      "org": "东站",
+      "care": "bath",
+      "service": "东01a",
+      "performed": "2026-08-02",
+      "lines": "东01a,东01b",
+      "evidence": "E2东01",
+      "inspector": "F2",
+      "source": "random",
+      "independent": true,
+      "individual_correction": true,
+      "org_estimate_contribution": true,
+      "note": "随机抽签且未被冲突更正波及，可计入机构概率结论"
+    },
+    {
+      "round": "R2",
+      "org": "东站",
+      "care": "bath",
+      "service": "东15a",
+      "performed": "2026-08-02",
+      "lines": "东15a",
+      "evidence": "D2",
+      "inspector": "F4",
+      "source": "directed",
+      "independent": true,
+      "individual_correction": true,
+      "org_estimate_contribution": false,
+      "note": "定向或外部发现，只能纠正个案，不进入机构概率结论"
+    },
+    {
+      "round": "R2",
+      "org": "东站",
+      "care": "clean",
+      "service": "东22a",
+      "performed": "2026-08-02",
+      "lines": "东22a,东22b,东22c",
+      "evidence": "E2东22",
+      "inspector": "F2",
+      "source": "random",
+      "independent": true,
+      "individual_correction": true,
+      "org_estimate_contribution": true,
+      "note": "随机抽签且未被冲突更正波及，可计入机构概率结论"
+    },
+    {
+      "round": "R2",
+      "org": "东站",
+      "care": "bath",
+      "service": "东29a",
+      "performed": "2026-08-02",
+      "lines": "东29a,东29b",
+      "evidence": "E2东29",
+      "inspector": "F3",
+      "source": "random",
+      "independent": true,
+      "individual_correction": true,
+      "org_estimate_contribution": true,
+      "note": "随机抽签且未被冲突更正波及，可计入机构概率结论"
+    },
+    {
+      "round": "R2",
+      "org": "西站",
+      "care": "bath",
+      "service": "西01a",
+      "performed": "2026-08-02",
+      "lines": "西01a,西01b",
+      "evidence": "E2西01",
+      "inspector": "F2",
+      "source": "random",
+      "independent": true,
+      "individual_correction": true,
+      "org_estimate_contribution": true,
+      "note": "随机抽签且未被冲突更正波及，可计入机构概率结论"
+    },
+    {
+      "round": "R2",
+      "org": "西站",
+      "care": "bath",
+      "service": "西29a",
+      "performed": "2026-08-02",
+      "lines": "西29a,西29b",
+      "evidence": "E2西29",
+      "inspector": "F3",
+      "source": "random",
+      "independent": true,
+      "individual_correction": true,
+      "org_estimate_contribution": true,
+      "note": "随机抽签且未被冲突更正波及，可计入机构概率结论"
+    },
+    {
+      "round": "R1",
+      "org": "东站",
+      "care": "bath",
+      "service": "",
+      "performed": "",
+      "lines": "",
+      "evidence": "",
+      "inspector": "",
+      "source": "external",
+      "independent": true,
+      "individual_correction": true,
+      "org_estimate_contribution": false,
+      "note": "M1 抽签外发现，只能按个案处理"
+    }
+  ],
+  "notices": [
+    {
+      "notice": "N1",
+      "round": "R1",
+      "org": "东站",
+      "care": "clean",
+      "scope": "org",
+      "evidence": "",
+      "service": "",
+      "delivered": "2026-05-22",
+      "status": "open",
+      "route": "withdrawn",
+      "org_rectification_allowed": false,
+      "independent_case": false,
+      "preserved_cases": "",
+      "basis": "R1 东站 clean：已核实 0/2，保守下界 0.000，门槛 0.12，判定 资料不足",
+      "closure": "机构层面概率证据不足，整改依据应撤回；通知仍须凭回执结案"
+    },
+    {
+      "notice": "N2",
+      "round": "R1",
+      "org": "东站",
+      "care": "bath",
+      "scope": "individual",
+      "evidence": "D1",
+      "service": "东15a",
+      "delivered": "2026-05-22",
+      "status": "open",
+      "route": "individual",
+      "org_rectification_allowed": false,
+      "independent_case": true,
+      "preserved_cases": "R1:东15a（D1）",
+      "basis": "D1 结论 absent（查验员 F4；未被冲突更正波及）",
+      "closure": "个案纠正成立，须凭回执结案；撤回机构普遍性结论不能关闭本件"
+    },
+    {
+      "notice": "N3",
+      "round": "R2",
+      "org": "西站",
+      "care": "bath",
+      "scope": "org",
+      "evidence": "",
+      "service": "",
+      "delivered": "2026-08-20",
+      "status": "open",
+      "route": "withdrawn",
+      "org_rectification_allowed": false,
+      "independent_case": false,
+      "preserved_cases": "R2:西01a（E2西01）;R2:西29a（E2西29）",
+      "basis": "R2 西站 bath：已核实 2/5，保守下界 0.061，门槛 0.10，判定 资料不足",
+      "closure": "机构层面概率证据不足，整改依据应撤回；通知仍须凭回执结案"
+    }
+  ],
+  "preserved_cases": [
+    {
+      "notice": "N2",
+      "notice_scope": "individual",
+      "round": "R1",
+      "org": "东站",
+      "care": "bath",
+      "case": "R1:东15a（D1）",
+      "reason": "个案通知本身即独立证实，凭回执结案"
+    },
+    {
+      "notice": "N3",
+      "notice_scope": "org",
+      "round": "R2",
+      "org": "西站",
+      "care": "bath",
+      "case": "R2:西01a（E2西01）",
+      "reason": "机构层结论已撤回，但该个案由独立查验证实漏做，不能被撤回关闭"
+    },
+    {
+      "notice": "N3",
+      "notice_scope": "org",
+      "round": "R2",
+      "org": "西站",
+      "care": "bath",
+      "case": "R2:西29a（E2西29）",
+      "reason": "机构层结论已撤回，但该个案由独立查验证实漏做，不能被撤回关闭"
+    }
+  ],
+  "supplement": [
+    {
+      "round": "R1",
+      "org": "东站",
+      "care": "bath",
+      "stage": "record_recheck",
+      "mode": "旧轮次只做凭证复核，不新增概率样本",
+      "decision": "资料不足",
+      "point": "1/9",
+      "lower": 0.011638466884251797,
+      "upper": 0.9392309503492315,
+      "threshold": 0.1,
+      "cap": 3,
+      "unresolved_drawn": 6,
+      "verified_drawn": 3,
+      "eligible_pool": 6,
+      "pool_kind": "本轮已抽到但未能核查的服务",
+      "eligible_frame_services": 16,
+      "excluded_revisit_services": 1,
+      "scope_low": 1,
+      "scope_high": 3,
+      "need_all_absent": 2,
+      "need_all_valid": -1,
+      "can_exceed": true,
+      "can_clear": false,
+      "note": "先复核已抽到但未能核查的服务；新增抽取单独标记阶段，不得占用已发出的复访任务，合并出数时按层重算权重"
+    },
+    {
+      "round": "R1",
+      "org": "东站",
+      "care": "clean",
+      "stage": "record_recheck",
+      "mode": "旧轮次只做凭证复核，不新增概率样本",
+      "decision": "资料不足",
+      "point": "0/9",
+      "lower": 0.0,
+      "upper": 0.9392309503492315,
+      "threshold": 0.12,
+      "cap": 4,
+      "unresolved_drawn": 7,
+      "verified_drawn": 2,
+      "eligible_pool": 7,
+      "pool_kind": "本轮已抽到但未能核查的服务",
+      "eligible_frame_services": 15,
+      "excluded_revisit_services": 0,
+      "scope_low": 1,
+      "scope_high": 4,
+      "need_all_absent": 3,
+      "need_all_valid": -1,
+      "can_exceed": true,
+      "can_clear": false,
+      "note": "先复核已抽到但未能核查的服务；新增抽取单独标记阶段，不得占用已发出的复访任务，合并出数时按层重算权重"
+    },
+    {
+      "round": "R1",
+      "org": "西站",
+      "care": "bath",
+      "stage": "record_recheck",
+      "mode": "旧轮次只做凭证复核，不新增概率样本",
+      "decision": "资料不足",
+      "point": "1/8",
+      "lower": 0.013083718633998431,
+      "upper": 0.9869162813660015,
+      "threshold": 0.1,
+      "cap": 3,
+      "unresolved_drawn": 6,
+      "verified_drawn": 2,
+      "eligible_pool": 6,
+      "pool_kind": "本轮已抽到但未能核查的服务",
+      "eligible_frame_services": 16,
+      "excluded_revisit_services": 0,
+      "scope_low": 1,
+      "scope_high": 3,
+      "need_all_absent": 2,
+      "need_all_valid": -1,
+      "can_exceed": true,
+      "can_clear": false,
+      "note": "先复核已抽到但未能核查的服务；新增抽取单独标记阶段，不得占用已发出的复访任务，合并出数时按层重算权重"
+    },
+    {
+      "round": "R1",
+      "org": "西站",
+      "care": "clean",
+      "stage": "record_recheck",
+      "mode": "旧轮次只做凭证复核，不新增概率样本",
+      "decision": "资料不足",
+      "point": "0/8",
+      "lower": 0.0,
+      "upper": 0.853145067648656,
+      "threshold": 0.12,
+      "cap": 4,
+      "unresolved_drawn": 5,
+      "verified_drawn": 3,
+      "eligible_pool": 5,
+      "pool_kind": "本轮已抽到但未能核查的服务",
+      "eligible_frame_services": 16,
+      "excluded_revisit_services": 0,
+      "scope_low": 1,
+      "scope_high": 4,
+      "need_all_absent": 3,
+      "need_all_valid": -1,
+      "can_exceed": true,
+      "can_clear": false,
+      "note": "先复核已抽到但未能核查的服务；新增抽取单独标记阶段，不得占用已发出的复访任务，合并出数时按层重算权重"
+    },
+    {
+      "round": "R2",
+      "org": "东站",
+      "care": "bath",
+      "stage": "second_stage",
+      "mode": "第二阶段抽取：只在冻结补证框内抽，不补入过去母体",
+      "decision": "资料不足",
+      "point": "2/8",
+      "lower": 0.06862604725282423,
+      "upper": 0.853145067648656,
+      "threshold": 0.1,
+      "cap": 4,
+      "unresolved_drawn": 3,
+      "verified_drawn": 5,
+      "eligible_pool": 17,
+      "pool_kind": "冻结补证框内尚未抽到的服务",
+      "eligible_frame_services": 17,
+      "excluded_revisit_services": 1,
+      "scope_low": 1,
+      "scope_high": 4,
+      "need_all_absent": 1,
+      "need_all_valid": 83,
+      "can_exceed": true,
+      "can_clear": false,
+      "note": "先复核已抽到但未能核查的服务；新增抽取单独标记阶段，不得占用已发出的复访任务，合并出数时按层重算权重"
+    },
+    {
+      "round": "R2",
+      "org": "东站",
+      "care": "clean",
+      "stage": "second_stage",
+      "mode": "第二阶段抽取：只在冻结补证框内抽，不补入过去母体",
+      "decision": "资料不足",
+      "point": "1/9",
+      "lower": 0.011638466884251797,
+      "upper": 0.7896037618446188,
+      "threshold": 0.12,
+      "cap": 5,
+      "unresolved_drawn": 4,
+      "verified_drawn": 5,
+      "eligible_pool": 15,
+      "pool_kind": "冻结补证框内尚未抽到的服务",
+      "eligible_frame_services": 15,
+      "excluded_revisit_services": 0,
+      "scope_low": 1,
+      "scope_high": 5,
+      "need_all_absent": 3,
+      "need_all_valid": 67,
+      "can_exceed": true,
+      "can_clear": false,
+      "note": "先复核已抽到但未能核查的服务；新增抽取单独标记阶段，不得占用已发出的复访任务，合并出数时按层重算权重"
+    },
+    {
+      "round": "R2",
+      "org": "西站",
+      "care": "bath",
+      "stage": "second_stage",
+      "mode": "第二阶段抽取：只在冻结补证框内抽，不补入过去母体",
+      "decision": "资料不足",
+      "point": "2/9",
+      "lower": 0.0607690496507684,
+      "upper": 0.8705027031423105,
+      "threshold": 0.1,
+      "cap": 4,
+      "unresolved_drawn": 4,
+      "verified_drawn": 5,
+      "eligible_pool": 17,
+      "pool_kind": "冻结补证框内尚未抽到的服务",
+      "eligible_frame_services": 17,
+      "excluded_revisit_services": 0,
+      "scope_low": 1,
+      "scope_high": 4,
+      "need_all_absent": 1,
+      "need_all_valid": 95,
+      "can_exceed": true,
+      "can_clear": false,
+      "note": "先复核已抽到但未能核查的服务；新增抽取单独标记阶段，不得占用已发出的复访任务，合并出数时按层重算权重"
+    },
+    {
+      "round": "R2",
+      "org": "西站",
+      "care": "clean",
+      "stage": "second_stage",
+      "mode": "第二阶段抽取：只在冻结补证框内抽，不补入过去母体",
+      "decision": "资料不足",
+      "point": "0/8",
+      "lower": 0.0,
+      "upper": 0.6553768131459812,
+      "threshold": 0.12,
+      "cap": 5,
+      "unresolved_drawn": 3,
+      "verified_drawn": 5,
+      "eligible_pool": 16,
+      "pool_kind": "冻结补证框内尚未抽到的服务",
+      "eligible_frame_services": 16,
+      "excluded_revisit_services": 0,
+      "scope_low": 1,
+      "scope_high": 5,
+      "need_all_absent": 4,
+      "need_all_valid": 46,
+      "can_exceed": true,
+      "can_clear": false,
+      "note": "先复核已抽到但未能核查的服务；新增抽取单独标记阶段，不得占用已发出的复访任务，合并出数时按层重算权重"
+    }
+  ],
+  "coverage_gaps": [
+    {
+      "round": "R1",
+      "org": "东站",
+      "care": "bath",
+      "services": 19,
+      "both_frames": 10,
+      "web_only": 5,
+      "paper_only": 4,
+      "web_only_services": "东05a,东09a,东15a,东25a,东27a",
+      "paper_only_services": "东07b,东09b,东21b,东27b",
+      "same_frame_duplicate": 2,
+      "same_frame_duplicate_services": "东11a,东33a",
+      "candidate_pairs": 2,
+      "candidate_list": "东09a|东09b,东27a|东27b",
+      "services_if_candidates_merge": 17,
+      "unlisted_findings": "M1",
+      "late_union_findings": ""
+    },
+    {
+      "round": "R1",
+      "org": "东站",
+      "care": "clean",
+      "services": 20,
+      "both_frames": 11,
+      "web_only": 5,
+      "paper_only": 4,
+      "web_only_services": "东10a,东18a,东20a,东30a,东36a",
+      "paper_only_services": "东14b,东18b,东28b,东36b",
+      "same_frame_duplicate": 1,
+      "same_frame_duplicate_services": "东22a",
+      "candidate_pairs": 2,
+      "candidate_list": "东18a|东18b,东36a|东36b",
+      "services_if_candidates_merge": 18,
+      "unlisted_findings": "",
+      "late_union_findings": ""
+    },
+    {
+      "round": "R1",
+      "org": "西站",
+      "care": "bath",
+      "services": 19,
+      "both_frames": 10,
+      "web_only": 5,
+      "paper_only": 4,
+      "web_only_services": "西05a,西09a,西15a,西25a,西27a",
+      "paper_only_services": "西07b,西09b,西21b,西27b",
+      "same_frame_duplicate": 2,
+      "same_frame_duplicate_services": "西11a,西33a",
+      "candidate_pairs": 2,
+      "candidate_list": "西09a|西09b,西27a|西27b",
+      "services_if_candidates_merge": 17,
+      "unlisted_findings": "",
+      "late_union_findings": ""
+    },
+    {
+      "round": "R1",
+      "org": "西站",
+      "care": "clean",
+      "services": 20,
+      "both_frames": 11,
+      "web_only": 5,
+      "paper_only": 4,
+      "web_only_services": "西10a,西18a,西20a,西30a,西36a",
+      "paper_only_services": "西14b,西18b,西28b,西36b",
+      "same_frame_duplicate": 1,
+      "same_frame_duplicate_services": "西22a",
+      "candidate_pairs": 2,
+      "candidate_list": "西18a|西18b,西36a|西36b",
+      "services_if_candidates_merge": 18,
+      "unlisted_findings": "",
+      "late_union_findings": "M2"
+    },
+    {
+      "round": "R2",
+      "org": "东站",
+      "care": "bath",
+      "services": 19,
+      "both_frames": 10,
+      "web_only": 5,
+      "paper_only": 4,
+      "web_only_services": "东05a,东09a,东15a,东25a,东27a",
+      "paper_only_services": "东07b,东09b,东21b,东27b",
+      "same_frame_duplicate": 2,
+      "same_frame_duplicate_services": "东11a,东33a",
+      "candidate_pairs": 2,
+      "candidate_list": "东09a|东09b,东27a|东27b",
+      "services_if_candidates_merge": 17,
+      "unlisted_findings": "",
+      "late_union_findings": ""
+    },
+    {
+      "round": "R2",
+      "org": "东站",
+      "care": "clean",
+      "services": 20,
+      "both_frames": 11,
+      "web_only": 5,
+      "paper_only": 4,
+      "web_only_services": "东10a,东18a,东20a,东30a,东36a",
+      "paper_only_services": "东14b,东18b,东28b,东36b",
+      "same_frame_duplicate": 1,
+      "same_frame_duplicate_services": "东22a",
+      "candidate_pairs": 2,
+      "candidate_list": "东18a|东18b,东36a|东36b",
+      "services_if_candidates_merge": 18,
+      "unlisted_findings": "",
+      "late_union_findings": ""
+    },
+    {
+      "round": "R2",
+      "org": "西站",
+      "care": "bath",
+      "services": 19,
+      "both_frames": 10,
+      "web_only": 5,
+      "paper_only": 4,
+      "web_only_services": "西05a,西09a,西15a,西25a,西27a",
+      "paper_only_services": "西07b,西09b,西21b,西27b",
+      "same_frame_duplicate": 2,
+      "same_frame_duplicate_services": "西11a,西33a",
+      "candidate_pairs": 2,
+      "candidate_list": "西09a|西09b,西27a|西27b",
+      "services_if_candidates_merge": 17,
+      "unlisted_findings": "",
+      "late_union_findings": ""
+    },
+    {
+      "round": "R2",
+      "org": "西站",
+      "care": "clean",
+      "services": 20,
+      "both_frames": 11,
+      "web_only": 5,
+      "paper_only": 4,
+      "web_only_services": "西10a,西18a,西20a,西30a,西36a",
+      "paper_only_services": "西14b,西18b,西28b,西36b",
+      "same_frame_duplicate": 1,
+      "same_frame_duplicate_services": "西22a",
+      "candidate_pairs": 2,
+      "candidate_list": "西18a|西18b,西36a|西36b",
+      "services_if_candidates_merge": 18,
+      "unlisted_findings": "",
+      "late_union_findings": ""
+    }
+  ],
+  "candidate_sensitivity": [
+    {
+      "round": "R1",
+      "org": "东站",
+      "care": "bath",
+      "services_base": 19,
+      "services_if_merged": 17,
+      "candidate_pairs": 2,
+      "absent": 1,
+      "valid": 2,
+      "unresolved": 6,
+      "lower": 0.011638466884251797,
+      "upper": 0.9392309503492315,
+      "decision": "资料不足",
+      "decision_base": "资料不足"
+    },
+    {
+      "round": "R1",
+      "org": "东站",
+      "care": "clean",
+      "services_base": 20,
+      "services_if_merged": 18,
+      "candidate_pairs": 2,
+      "absent": 0,
+      "valid": 2,
+      "unresolved": 7,
+      "lower": 0.0,
+      "upper": 0.9392309503492315,
+      "decision": "资料不足",
+      "decision_base": "资料不足"
+    },
+    {
+      "round": "R1",
+      "org": "西站",
+      "care": "bath",
+      "services_base": 19,
+      "services_if_merged": 17,
+      "candidate_pairs": 2,
+      "absent": 1,
+      "valid": 1,
+      "unresolved": 6,
+      "lower": 0.013083718633998431,
+      "upper": 0.9869162813660015,
+      "decision": "资料不足",
+      "decision_base": "资料不足"
+    },
+    {
+      "round": "R1",
+      "org": "西站",
+      "care": "clean",
+      "services_base": 20,
+      "services_if_merged": 18,
+      "candidate_pairs": 2,
+      "absent": 0,
+      "valid": 3,
+      "unresolved": 5,
+      "lower": 0.0,
+      "upper": 0.853145067648656,
+      "decision": "资料不足",
+      "decision_base": "资料不足"
+    },
+    {
+      "round": "R2",
+      "org": "东站",
+      "care": "bath",
+      "services_base": 19,
+      "services_if_merged": 17,
+      "candidate_pairs": 2,
+      "absent": 2,
+      "valid": 3,
+      "unresolved": 3,
+      "lower": 0.06862604725282423,
+      "upper": 0.853145067648656,
+      "decision": "资料不足",
+      "decision_base": "资料不足"
+    },
+    {
+      "round": "R2",
+      "org": "东站",
+      "care": "clean",
+      "services_base": 20,
+      "services_if_merged": 18,
+      "candidate_pairs": 2,
+      "absent": 1,
+      "valid": 4,
+      "unresolved": 4,
+      "lower": 0.011638466884251797,
+      "upper": 0.7896037618446188,
+      "decision": "资料不足",
+      "decision_base": "资料不足"
+    },
+    {
+      "round": "R2",
+      "org": "西站",
+      "care": "bath",
+      "services_base": 19,
+      "services_if_merged": 17,
+      "candidate_pairs": 2,
+      "absent": 2,
+      "valid": 3,
+      "unresolved": 4,
+      "lower": 0.0607690496507684,
+      "upper": 0.8705027031423105,
+      "decision": "资料不足",
+      "decision_base": "资料不足"
+    },
+    {
+      "round": "R2",
+      "org": "西站",
+      "care": "clean",
+      "services_base": 20,
+      "services_if_merged": 18,
+      "candidate_pairs": 2,
+      "absent": 0,
+      "valid": 5,
+      "unresolved": 3,
+      "lower": 0.0,
+      "upper": 0.6553768131459812,
+      "decision": "资料不足",
+      "decision_base": "资料不足"
+    }
+  ],
+  "shared_evidence": [
+    {
+      "evidence": "E1西02",
+      "round": "R1",
+      "inspector": "F3",
+      "outcome": "valid",
+      "lines": "西02a,西02b",
+      "frames": "paper,web",
+      "services": "西02a",
+      "contested_by": "",
+      "effective_outcome": "valid"
+    },
+    {
+      "evidence": "E1西19",
+      "round": "R1",
+      "inspector": "F2",
+      "outcome": "valid",
+      "lines": "西19a,西19b",
+      "frames": "paper,web",
+      "services": "西19a",
+      "contested_by": "M3",
+      "effective_outcome": "contested"
+    },
+    {
+      "evidence": "E2东11",
+      "round": "R2",
+      "inspector": "F3",
+      "outcome": "valid",
+      "lines": "东11a,东11b",
+      "frames": "paper,web",
+      "services": "东11a",
+      "contested_by": "",
+      "effective_outcome": "valid"
+    },
+    {
+      "evidence": "E2西02",
+      "round": "R2",
+      "inspector": "F3",
+      "outcome": "valid",
+      "lines": "西02a,西02b",
+      "frames": "paper,web",
+      "services": "西02a",
+      "contested_by": "",
+      "effective_outcome": "valid"
+    }
+  ],
+  "strata": [
+    {
+      "round": "R1",
+      "org": "东站",
+      "care": "bath",
+      "frame": "web",
+      "frame_lines": 17,
+      "drawn_lines": 5,
+      "services_in_frame": 15,
+      "services_sampled": 5,
+      "drawn_unverified": 3
+    },
+    {
+      "round": "R1",
+      "org": "东站",
+      "care": "bath",
+      "frame": "paper",
+      "frame_lines": 14,
+      "drawn_lines": 4,
+      "services_in_frame": 14,
+      "services_sampled": 4,
+      "drawn_unverified": 3
+    },
+    {
+      "round": "R1",
+      "org": "东站",
+      "care": "clean",
+      "frame": "web",
+      "frame_lines": 17,
+      "drawn_lines": 5,
+      "services_in_frame": 16,
+      "services_sampled": 5,
+      "drawn_unverified": 4
+    },
+    {
+      "round": "R1",
+      "org": "东站",
+      "care": "clean",
+      "frame": "paper",
+      "frame_lines": 15,
+      "drawn_lines": 4,
+      "services_in_frame": 15,
+      "services_sampled": 4,
+      "drawn_unverified": 3
+    },
+    {
+      "round": "R1",
+      "org": "西站",
+      "care": "bath",
+      "frame": "web",
+      "frame_lines": 17,
+      "drawn_lines": 5,
+      "services_in_frame": 15,
+      "services_sampled": 5,
+      "drawn_unverified": 3
+    },
+    {
+      "round": "R1",
+      "org": "西站",
+      "care": "bath",
+      "frame": "paper",
+      "frame_lines": 14,
+      "drawn_lines": 4,
+      "services_in_frame": 14,
+      "services_sampled": 4,
+      "drawn_unverified": 4
+    },
+    {
+      "round": "R1",
+      "org": "西站",
+      "care": "clean",
+      "frame": "web",
+      "frame_lines": 17,
+      "drawn_lines": 5,
+      "services_in_frame": 16,
+      "services_sampled": 5,
+      "drawn_unverified": 3
+    },
+    {
+      "round": "R1",
+      "org": "西站",
+      "care": "clean",
+      "frame": "paper",
+      "frame_lines": 15,
+      "drawn_lines": 4,
+      "services_in_frame": 15,
+      "services_sampled": 4,
+      "drawn_unverified": 2
+    },
+    {
+      "round": "R2",
+      "org": "东站",
+      "care": "bath",
+      "frame": "web",
+      "frame_lines": 17,
+      "drawn_lines": 5,
+      "services_in_frame": 15,
+      "services_sampled": 5,
+      "drawn_unverified": 2
+    },
+    {
+      "round": "R2",
+      "org": "东站",
+      "care": "bath",
+      "frame": "paper",
+      "frame_lines": 14,
+      "drawn_lines": 4,
+      "services_in_frame": 14,
+      "services_sampled": 4,
+      "drawn_unverified": 1
+    },
+    {
+      "round": "R2",
+      "org": "东站",
+      "care": "clean",
+      "frame": "web",
+      "frame_lines": 17,
+      "drawn_lines": 5,
+      "services_in_frame": 16,
+      "services_sampled": 5,
+      "drawn_unverified": 2
+    },
+    {
+      "round": "R2",
+      "org": "东站",
+      "care": "clean",
+      "frame": "paper",
+      "frame_lines": 15,
+      "drawn_lines": 4,
+      "services_in_frame": 15,
+      "services_sampled": 4,
+      "drawn_unverified": 2
+    },
+    {
+      "round": "R2",
+      "org": "西站",
+      "care": "bath",
+      "frame": "web",
+      "frame_lines": 17,
+      "drawn_lines": 5,
+      "services_in_frame": 15,
+      "services_sampled": 5,
+      "drawn_unverified": 2
+    },
+    {
+      "round": "R2",
+      "org": "西站",
+      "care": "bath",
+      "frame": "paper",
+      "frame_lines": 14,
+      "drawn_lines": 4,
+      "services_in_frame": 14,
+      "services_sampled": 4,
+      "drawn_unverified": 2
+    },
+    {
+      "round": "R2",
+      "org": "西站",
+      "care": "clean",
+      "frame": "web",
+      "frame_lines": 17,
+      "drawn_lines": 5,
+      "services_in_frame": 16,
+      "services_sampled": 5,
+      "drawn_unverified": 2
+    },
+    {
+      "round": "R2",
+      "org": "西站",
+      "care": "clean",
+      "frame": "paper",
+      "frame_lines": 15,
+      "drawn_lines": 4,
+      "services_in_frame": 15,
+      "services_sampled": 4,
+      "drawn_unverified": 1
+    }
+  ],
+  "reconciliation": [
+    {
+      "round": "R1",
+      "frame_lines": 126,
+      "services": 78,
+      "signed_links": 48,
+      "candidate_pairs": 8,
+      "both_frame_services": 42,
+      "single_frame_services": 36,
+      "same_frame_duplicate_services": 6,
+      "random_draws": 36,
+      "distinct_sampled_services": 34,
+      "repeated_draws": 2,
+      "draws_but_unverified": 24,
+      "verified_services": 10,
+      "directed_draws": 1,
+      "undrawn_services": 44
+    },
+    {
+      "round": "R2",
+      "frame_lines": 126,
+      "services": 78,
+      "signed_links": 48,
+      "candidate_pairs": 8,
+      "both_frame_services": 42,
+      "single_frame_services": 36,
+      "same_frame_duplicate_services": 6,
+      "random_draws": 36,
+      "distinct_sampled_services": 34,
+      "repeated_draws": 2,
+      "draws_but_unverified": 14,
+      "verified_services": 20,
+      "directed_draws": 1,
+      "undrawn_services": 44
+    }
+  ],
+  "round_ledger": [
+    {
+      "round": "R1",
+      "record": "东站 bath",
+      "scope": "org_estimate",
+      "conclusion": "已核实 1/3，保守区间 [0.012, 0.939]，门槛 0.10，资料不足",
+      "org_rectification_allowed": false,
+      "individual_only": false,
+      "insufficient": true
+    },
+    {
+      "round": "R1",
+      "record": "东站 clean",
+      "scope": "org_estimate",
+      "conclusion": "已核实 0/2，保守区间 [0.000, 0.939]，门槛 0.12，资料不足",
+      "org_rectification_allowed": false,
+      "individual_only": false,
+      "insufficient": true
+    },
+    {
+      "round": "R1",
+      "record": "西站 bath",
+      "scope": "org_estimate",
+      "conclusion": "已核实 1/2，保守区间 [0.013, 0.987]，门槛 0.10，资料不足",
+      "org_rectification_allowed": false,
+      "individual_only": false,
+      "insufficient": true
+    },
+    {
+      "round": "R1",
+      "record": "西站 clean",
+      "scope": "org_estimate",
+      "conclusion": "已核实 0/3，保守区间 [0.000, 0.853]，门槛 0.12，资料不足",
+      "org_rectification_allowed": false,
+      "individual_only": false,
+      "insufficient": true
+    },
+    {
+      "round": "R1",
+      "record": "N1",
+      "scope": "org",
+      "conclusion": "机构层面概率证据不足，整改依据应撤回；通知仍须凭回执结案",
+      "org_rectification_allowed": false,
+      "individual_only": false,
+      "insufficient": true
+    },
+    {
+      "round": "R1",
+      "record": "N2",
+      "scope": "individual",
+      "conclusion": "个案纠正成立，须凭回执结案；撤回机构普遍性结论不能关闭本件",
+      "org_rectification_allowed": false,
+      "individual_only": true,
+      "insufficient": false
+    },
+    {
+      "round": "R1",
+      "record": "M1",
+      "scope": "unlisted",
+      "conclusion": "抽签外发现：不在任一冻结清单内，不进入概率估计，只能纠正个案",
+      "org_rectification_allowed": false,
+      "individual_only": true,
+      "insufficient": false
+    },
+    {
+      "round": "R1",
+      "record": "M2",
+      "scope": "late_union",
+      "conclusion": "迟到的归并：无 signed 证据，不并入过去母体；当期覆盖缺口照报",
+      "org_rectification_allowed": false,
+      "individual_only": false,
+      "insufficient": true
+    },
+    {
+      "round": "R1",
+      "record": "M3",
+      "scope": "conflict",
+      "conclusion": "独立性更正：10 份凭证降为存疑，涉及 10 件已抽服务；其中 3 件原漏做结论撤回，须重算的层为 R1 东站 bath、R1 东站 clean、R1 西站 bath、R1 西站 clean；其中 3 层超出登记时的 东站 clean，因为该查验员的凭证跨机构、跨类型",
+      "org_rectification_allowed": false,
+      "individual_only": true,
+      "insufficient": true
+    },
+    {
+      "round": "R1",
+      "record": "东15a",
+      "scope": "directed",
+      "conclusion": "定向或外部发现，只能纠正个案，不进入机构概率结论",
+      "org_rectification_allowed": false,
+      "individual_only": true,
+      "insufficient": false
+    },
+    {
+      "round": "R1",
+      "record": "抽签外",
+      "scope": "external",
+      "conclusion": "M1 抽签外发现，只能按个案处理",
+      "org_rectification_allowed": false,
+      "individual_only": true,
+      "insufficient": false
+    },
+    {
+      "round": "R2",
+      "record": "东站 bath",
+      "scope": "org_estimate",
+      "conclusion": "已核实 2/5，保守区间 [0.069, 0.853]，门槛 0.10，资料不足",
+      "org_rectification_allowed": false,
+      "individual_only": false,
+      "insufficient": true
+    },
+    {
+      "round": "R2",
+      "record": "东站 clean",
+      "scope": "org_estimate",
+      "conclusion": "已核实 1/5，保守区间 [0.012, 0.790]，门槛 0.12，资料不足",
+      "org_rectification_allowed": false,
+      "individual_only": false,
+      "insufficient": true
+    },
+    {
+      "round": "R2",
+      "record": "西站 bath",
+      "scope": "org_estimate",
+      "conclusion": "已核实 2/5，保守区间 [0.061, 0.871]，门槛 0.10，资料不足",
+      "org_rectification_allowed": false,
+      "individual_only": false,
+      "insufficient": true
+    },
+    {
+      "round": "R2",
+      "record": "西站 clean",
+      "scope": "org_estimate",
+      "conclusion": "已核实 0/5，保守区间 [0.000, 0.655]，门槛 0.12，资料不足",
+      "org_rectification_allowed": false,
+      "individual_only": false,
+      "insufficient": true
+    },
+    {
+      "round": "R2",
+      "record": "N3",
+      "scope": "org",
+      "conclusion": "机构层面概率证据不足，整改依据应撤回；通知仍须凭回执结案",
+      "org_rectification_allowed": false,
+      "individual_only": false,
+      "insufficient": true
+    },
+    {
+      "round": "R2",
+      "record": "M4",
+      "scope": "conflict",
+      "conclusion": "独立性更正：14 份凭证降为存疑，涉及 14 件已抽服务；其中 0 件原漏做结论撤回，须重算的层为 R2 东站 bath、R2 东站 clean、R2 西站 bath、R2 西站 clean；其中 3 层超出登记时的 西站 bath，因为该查验员的凭证跨机构、跨类型",
+      "org_rectification_allowed": false,
+      "individual_only": true,
+      "insufficient": true
+    },
+    {
+      "round": "R2",
+      "record": "东15a",
+      "scope": "directed",
+      "conclusion": "定向或外部发现，只能纠正个案，不进入机构概率结论",
+      "org_rectification_allowed": false,
+      "individual_only": true,
+      "insufficient": false
+    }
+  ]
+}

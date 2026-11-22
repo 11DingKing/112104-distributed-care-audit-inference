@@ -1,0 +1,5 @@
+evidence,round,inspector,outcome,lines,frames,services,contested_by,effective_outcome
+E1西02,R1,F3,valid,"西02a,西02b","paper,web",西02a,,valid
+E1西19,R1,F2,valid,"西19a,西19b","paper,web",西19a,M3,contested
+E2东11,R2,F3,valid,"东11a,东11b","paper,web",东11a,,valid
+E2西02,R2,F3,valid,"西02a,西02b","paper,web",西02a,,valid

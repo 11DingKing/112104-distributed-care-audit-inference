@@ -10,6 +10,8 @@
 
 ```sh
 python3 catalog.py
+python3 review.py            # 复核摘要；明细与报告写入 out/
+python3 review.py --check    # 只做资料一致性检查
 python3 -m unittest discover -s tests -v
 ```
 
@@ -24,3 +26,18 @@ python3 -m unittest discover -s tests -v
 - `office_findings.csv`。抽签外发现与独立性更正。related_evidence 为指定核查凭证，空白的冲突更正适用查验员当轮全部凭证。 主键由 `finding` 确定。
 - `audit_policy.csv`。政策要求统计失实比例的上下界口径，超限须按保守界判断；第二阶段只在有效补证框内抽取。 主键由 `round`、`care` 确定。
 - `notices.csv`。已经送达、待回执的个案或机构通知。 主键由 `notice` 确定。
+
+## 复核口径
+
+`review.py` 把“抽查登记的凭证行”换算成“真实服务个案”，在此之上做机构与区域的判断。要点：
+
+- **抽样单位与处置单位分开**。行的主键是 `round`+`line`，服务由 signed 关联归并；同一服务在两框、同框重复行或被重复抽中，都只算一件。
+- **只认 signed**。candidate 只登记为候选，不并入母体，也不参与正式区间；它只在 `candidate_sensitivity.csv` 里试算合并后会怎样。
+- **不跨轮归并**。各轮沿用相同行号但上门日期不同，是不同服务事件；跨轮只把样本相加，不按行号去重。
+- **概率估计只用随机抽签**。定向核查、抽签外发现和补录服务只能纠正个案，不进入机构概率结论；补录不进过去的母体，覆盖缺口另报。
+- **保守界**。区间用单侧精确二项界，分母是全部已抽服务：下界把“未能核查”当作没有漏做，上界当作漏做。只有下界越过门槛才判“超限”，只有上界低于门槛才判“未超限”，其余一律“资料不足”。`decision_if_unverified_ignored` 只用来说明忽略未核查会错到什么程度。
+- **独立性更正**。冲突更正涉及的凭证一律降为存疑，原结论（含漏做）撤回并重算；与它共享证据包的另一框记录同样受影响。
+- **补查**。只对“资料不足”的机构层提出，范围受政策 `followup_cap` 限制；旧轮次只复核已抽未核查的凭证，最新轮次才可在冻结补证框内做第二阶段抽取；不占用已发出的复访任务。
+- **通知分两条路**。机构层整改要有概率证据；被独立证实的个案仍须凭回执结案，撤回机构普遍性结论不能把它一并关掉。
+
+输出表：`units`（服务层归并与入样来源）、`estimates`/`cumulative_estimates`、`findings`、`case_corrections`、`notices`、`preserved_cases`、`supplement`、`coverage_gaps`、`candidate_sensitivity`、`shared_evidence`、`strata`、`reconciliation`、`round_ledger`，以及汇总的 `report.md`。
